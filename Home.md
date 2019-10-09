@@ -1,4 +1,3 @@
-Welcome to the Devops-Tutorials 
 # Open Source India Conference
 This is demo project pipeline for Open Source Conference by OSTL labs, IIIT-Bangalore.</br>
 Workshop link: [Devops Framework, OSI](https://www.opensourceindia.in/devops-framework-in-practice/) </br>
